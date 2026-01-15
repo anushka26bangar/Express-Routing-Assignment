@@ -1,0 +1,21 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Rahul",
+      "email": "rahul@gmail.com"
+    },
+    {
+      "id": 2,
+      "name": "Anita",
+      "email": "anita@gmail.com"
+    }
+  ],
+  "todos": [
+    {
+      "id": 1,
+      "title": "Study Express routing",
+      "completed": false
+    }
+  ]
+}
